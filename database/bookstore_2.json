@@ -1,0 +1,1064 @@
+[
+  {
+    "isbn": "0596159900",
+    "title": "Head First HTML and CSS",
+    "year": 2012,
+    "price": 26.78,
+    "page": 768,
+    "category": "IT",
+    "coverPhoto": "images/head.first.html.and.css.png",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "5",
+      "firstName": "Stoyan",
+      "lastName": "Stefanov"
+    }
+  },
+  {
+    "isbn": "978-1449369279",
+    "title": "WebSocket",
+    "year": 2015,
+    "price": 23.99,
+    "page": 144,
+    "category": "IT",
+    "coverPhoto": "images/websocket.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "1",
+      "firstName": "Andrew",
+      "lastName": "Lombardi"
+    }
+  },
+  {
+    "isbn": "Mastering JavaScript Design Patterns",
+    "title": "1783987987",
+    "year": 2014,
+    "price": 40.49,
+    "page": 290,
+    "category": "IT",
+    "coverPhoto": "images/mastering.javascript.design.patterns.jpg",
+    "publisher": {
+      "id": 4,
+      "name": "Packt"
+    },
+    "author": {
+      "identityNo": "8",
+      "firstName": "Simon",
+      "lastName": "Timms"
+    }
+  },
+  {
+    "isbn": "CSS3: The Missing Manual",
+    "title": "1449325947",
+    "year": 2013,
+    "price": 28.48,
+    "page": 650,
+    "category": "IT",
+    "coverPhoto": "images/css3.missing.manual.png",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "6",
+      "firstName": "Stoyan",
+      "lastName": "Stefanov"
+    }
+  },
+  {
+    "isbn": "0596806752",
+    "title": "JavaScript Patterns",
+    "year": 2010,
+    "price": 20.78,
+    "page": 236,
+    "category": "IT",
+    "coverPhoto": "images/javascript.patterns.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "4",
+      "firstName": "Stoyan",
+      "lastName": "Stefanov"
+    }
+  },
+  {
+    "isbn": "978-0441172719",
+    "title": "Dune",
+    "year": 1990,
+    "price": 16.68,
+    "page": 896,
+    "category": "Science Fiction",
+    "coverPhoto": "images/dune.jpg",
+    "publisher": {
+      "id": 2,
+      "name": "Ace"
+    },
+    "author": {
+      "identityNo": "2",
+      "firstName": "Frank",
+      "lastName": "Herbert"
+    }
+  },
+  {
+    "isbn": "1430263881",
+    "title": "Pro jQuery 2.0",
+    "year": 2013,
+    "price": 56.99,
+    "page": 1044,
+    "category": "IT",
+    "coverPhoto": "images/pro.jquery.2.png",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "7",
+      "firstName": "Stoyan",
+      "lastName": "Stefanov"
+    }
+  },
+  {
+    "isbn": "978-1617291999",
+    "title": "Java 8 in Action",
+    "year": 2014,
+    "price": 37.28,
+    "page": 424,
+    "category": "IT",
+    "coverPhoto": "images/java-8-in-action.jpg",
+    "publisher": {
+      "id": 3,
+      "name": "Manning Publication"
+    },
+    "author": {
+      "identityNo": "3",
+      "firstName": "Andrew",
+      "lastName": "Lombardi"
+    }
+  },
+  {
+    "isbn": "978-0345391803",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "year": 1995,
+    "price": 11.41,
+    "page": 224,
+    "category": "Science Fiction",
+    "coverPhoto": "images/the.hitchhikers.guide.to.the.galaxy.jpg",
+    "publisher": {
+      "id": 5,
+      "name": "Del Rey"
+    },
+    "author": {
+      "identityNo": "9",
+      "firstName": "Douglas",
+      "lastName": "Adams"
+    }
+  },
+  {
+    "isbn": "978-0132350884",
+    "title": "Clean Code",
+    "year": 2008,
+    "price": 39.99,
+    "page": 464,
+    "category": "IT",
+    "coverPhoto": "images/clean.code.jpg",
+    "publisher": {
+      "id": 6,
+      "name": "Prentice Hall"
+    },
+    "author": {
+      "identityNo": "10",
+      "firstName": "Robert",
+      "lastName": "Martin"
+    }
+  },
+  {
+    "isbn": "978-0201616224",
+    "title": "The Pragmatic Programmer",
+    "year": 1999,
+    "price": 44.5,
+    "page": 352,
+    "category": "IT",
+    "coverPhoto": "images/the.pragmatic.programmer.jpg",
+    "publisher": {
+      "id": 7,
+      "name": "Addison-Wesley"
+    },
+    "author": {
+      "identityNo": "11",
+      "firstName": "Andrew",
+      "lastName": "Hunt"
+    }
+  },
+  {
+    "isbn": "978-1449373320",
+    "title": "Designing Data-Intensive Applications",
+    "year": 2017,
+    "price": 49.99,
+    "page": 616,
+    "category": "IT",
+    "coverPhoto": "images/designing.data.intensive.applications.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "12",
+      "firstName": "Martin",
+      "lastName": "Kleppmann"
+    }
+  },
+  {
+    "isbn": "978-0596517748",
+    "title": "JavaScript: The Good Parts",
+    "year": 2008,
+    "price": 24.99,
+    "page": 176,
+    "category": "IT",
+    "coverPhoto": "images/javascript.the.good.parts.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "13",
+      "firstName": "Douglas",
+      "lastName": "Crockford"
+    }
+  },
+  {
+    "isbn": "978-1593279509",
+    "title": "Eloquent JavaScript",
+    "year": 2018,
+    "price": 31.95,
+    "page": 472,
+    "category": "IT",
+    "coverPhoto": "images/eloquent.javascript.jpg",
+    "publisher": {
+      "id": 8,
+      "name": "No Starch Press"
+    },
+    "author": {
+      "identityNo": "14",
+      "firstName": "Marijn",
+      "lastName": "Haverbeke"
+    }
+  },
+  {
+    "isbn": "978-1491950296",
+    "title": "Building Microservices",
+    "year": 2021,
+    "price": 52.0,
+    "page": 616,
+    "category": "IT",
+    "coverPhoto": "images/building.microservices.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "15",
+      "firstName": "Sam",
+      "lastName": "Newman"
+    }
+  },
+  {
+    "isbn": "978-0134494166",
+    "title": "Clean Architecture",
+    "year": 2017,
+    "price": 36.5,
+    "page": 432,
+    "category": "IT",
+    "coverPhoto": "images/clean.architecture.jpg",
+    "publisher": {
+      "id": 6,
+      "name": "Prentice Hall"
+    },
+    "author": {
+      "identityNo": "10",
+      "firstName": "Robert",
+      "lastName": "Martin"
+    }
+  },
+  {
+    "isbn": "978-0201633610",
+    "title": "Design Patterns",
+    "year": 1994,
+    "price": 54.99,
+    "page": 395,
+    "category": "IT",
+    "coverPhoto": "images/design.patterns.jpg",
+    "publisher": {
+      "id": 7,
+      "name": "Addison-Wesley"
+    },
+    "author": {
+      "identityNo": "16",
+      "firstName": "Erich",
+      "lastName": "Gamma"
+    }
+  },
+  {
+    "isbn": "978-0134757599",
+    "title": "Refactoring",
+    "year": 2018,
+    "price": 47.99,
+    "page": 448,
+    "category": "IT",
+    "coverPhoto": "images/refactoring.jpg",
+    "publisher": {
+      "id": 7,
+      "name": "Addison-Wesley"
+    },
+    "author": {
+      "identityNo": "17",
+      "firstName": "Martin",
+      "lastName": "Fowler"
+    }
+  },
+  {
+    "isbn": "978-1492040347",
+    "title": "Fluent Python",
+    "year": 2022,
+    "price": 59.99,
+    "page": 1012,
+    "category": "IT",
+    "coverPhoto": "images/fluent.python.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "18",
+      "firstName": "Luciano",
+      "lastName": "Ramalho"
+    }
+  },
+  {
+    "isbn": "978-1593279288",
+    "title": "Python Crash Course",
+    "year": 2019,
+    "price": 34.95,
+    "page": 544,
+    "category": "IT",
+    "coverPhoto": "images/python.crash.course.jpg",
+    "publisher": {
+      "id": 8,
+      "name": "No Starch Press"
+    },
+    "author": {
+      "identityNo": "19",
+      "firstName": "Eric",
+      "lastName": "Matthes"
+    }
+  },
+  {
+    "isbn": "978-1617294136",
+    "title": "Spring in Action",
+    "year": 2022,
+    "price": 49.99,
+    "page": 520,
+    "category": "IT",
+    "coverPhoto": "images/spring.in.action.jpg",
+    "publisher": {
+      "id": 3,
+      "name": "Manning Publication"
+    },
+    "author": {
+      "identityNo": "20",
+      "firstName": "Craig",
+      "lastName": "Walls"
+    }
+  },
+  {
+    "isbn": "978-1617292545",
+    "title": "Soft Skills",
+    "year": 2014,
+    "price": 29.99,
+    "page": 504,
+    "category": "IT",
+    "coverPhoto": "images/soft.skills.jpg",
+    "publisher": {
+      "id": 3,
+      "name": "Manning Publication"
+    },
+    "author": {
+      "identityNo": "21",
+      "firstName": "John",
+      "lastName": "Sonmez"
+    }
+  },
+  {
+    "isbn": "978-1491903995",
+    "title": "You Don't Know JS: Scope & Closures",
+    "year": 2014,
+    "price": 19.99,
+    "page": 98,
+    "category": "IT",
+    "coverPhoto": "images/you.don.t.know.js.scope.closures.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "22",
+      "firstName": "Kyle",
+      "lastName": "Simpson"
+    }
+  },
+  {
+    "isbn": "978-0735619678",
+    "title": "Code Complete",
+    "year": 2004,
+    "price": 45.0,
+    "page": 960,
+    "category": "IT",
+    "coverPhoto": "images/code.complete.jpg",
+    "publisher": {
+      "id": 9,
+      "name": "Microsoft Press"
+    },
+    "author": {
+      "identityNo": "23",
+      "firstName": "Steve",
+      "lastName": "McConnell"
+    }
+  },
+  {
+    "isbn": "978-0321125217",
+    "title": "Domain-Driven Design",
+    "year": 2003,
+    "price": 55.0,
+    "page": 560,
+    "category": "IT",
+    "coverPhoto": "images/domain.driven.design.jpg",
+    "publisher": {
+      "id": 7,
+      "name": "Addison-Wesley"
+    },
+    "author": {
+      "identityNo": "24",
+      "firstName": "Eric",
+      "lastName": "Evans"
+    }
+  },
+  {
+    "isbn": "978-1491918890",
+    "title": "Learning React",
+    "year": 2020,
+    "price": 42.99,
+    "page": 310,
+    "category": "IT",
+    "coverPhoto": "images/learning.react.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "25",
+      "firstName": "Alex",
+      "lastName": "Banks"
+    }
+  },
+  {
+    "isbn": "978-1789955750",
+    "title": "Hands-On Machine Learning with Scikit-Learn",
+    "year": 2019,
+    "price": 58.99,
+    "page": 856,
+    "category": "IT",
+    "coverPhoto": "images/hands.on.machine.learning.with.scikit.learn.jpg",
+    "publisher": {
+      "id": 1,
+      "name": "O'Reilly"
+    },
+    "author": {
+      "identityNo": "26",
+      "firstName": "Aurelien",
+      "lastName": "Geron"
+    }
+  },
+  {
+    "isbn": "978-0262033848",
+    "title": "Introduction to Algorithms",
+    "year": 2009,
+    "price": 89.99,
+    "page": 1312,
+    "category": "IT",
+    "coverPhoto": "images/introduction.to.algorithms.jpg",
+    "publisher": {
+      "id": 10,
+      "name": "MIT Press"
+    },
+    "author": {
+      "identityNo": "27",
+      "firstName": "Thomas",
+      "lastName": "Cormen"
+    }
+  },
+  {
+    "isbn": "978-1617294532",
+    "title": "Grokking Algorithms",
+    "year": 2016,
+    "price": 38.99,
+    "page": 256,
+    "category": "IT",
+    "coverPhoto": "images/grokking.algorithms.jpg",
+    "publisher": {
+      "id": 3,
+      "name": "Manning Publication"
+    },
+    "author": {
+      "identityNo": "28",
+      "firstName": "Aditya",
+      "lastName": "Bhargava"
+    }
+  },
+  {
+    "isbn": "978-0553293357",
+    "title": "Foundation",
+    "year": 1991,
+    "price": 14.99,
+    "page": 296,
+    "category": "Science Fiction",
+    "coverPhoto": "images/foundation.jpg",
+    "publisher": {
+      "id": 11,
+      "name": "Bantam"
+    },
+    "author": {
+      "identityNo": "29",
+      "firstName": "Isaac",
+      "lastName": "Asimov"
+    }
+  },
+  {
+    "isbn": "978-0553294385",
+    "title": "I, Robot",
+    "year": 2004,
+    "price": 15.99,
+    "page": 256,
+    "category": "Science Fiction",
+    "coverPhoto": "images/i.robot.jpg",
+    "publisher": {
+      "id": 11,
+      "name": "Bantam"
+    },
+    "author": {
+      "identityNo": "29",
+      "firstName": "Isaac",
+      "lastName": "Asimov"
+    }
+  },
+  {
+    "isbn": "978-0441569595",
+    "title": "Neuromancer",
+    "year": 1984,
+    "price": 16.99,
+    "page": 271,
+    "category": "Science Fiction",
+    "coverPhoto": "images/neuromancer.jpg",
+    "publisher": {
+      "id": 2,
+      "name": "Ace"
+    },
+    "author": {
+      "identityNo": "30",
+      "firstName": "William",
+      "lastName": "Gibson"
+    }
+  },
+  {
+    "isbn": "978-0553380958",
+    "title": "Snow Crash",
+    "year": 2000,
+    "price": 17.5,
+    "page": 440,
+    "category": "Science Fiction",
+    "coverPhoto": "images/snow.crash.jpg",
+    "publisher": {
+      "id": 11,
+      "name": "Bantam"
+    },
+    "author": {
+      "identityNo": "31",
+      "firstName": "Neal",
+      "lastName": "Stephenson"
+    }
+  },
+  {
+    "isbn": "978-0812550702",
+    "title": "Ender's Game",
+    "year": 1994,
+    "price": 12.99,
+    "page": 324,
+    "category": "Science Fiction",
+    "coverPhoto": "images/ender.s.game.jpg",
+    "publisher": {
+      "id": 12,
+      "name": "Tor Books"
+    },
+    "author": {
+      "identityNo": "32",
+      "firstName": "Orson",
+      "lastName": "Card"
+    }
+  },
+  {
+    "isbn": "978-0765377067",
+    "title": "The Three-Body Problem",
+    "year": 2014,
+    "price": 18.99,
+    "page": 400,
+    "category": "Science Fiction",
+    "coverPhoto": "images/the.three.body.problem.jpg",
+    "publisher": {
+      "id": 12,
+      "name": "Tor Books"
+    },
+    "author": {
+      "identityNo": "33",
+      "firstName": "Cixin",
+      "lastName": "Liu"
+    }
+  },
+  {
+    "isbn": "978-0553418026",
+    "title": "The Martian",
+    "year": 2014,
+    "price": 15.0,
+    "page": 384,
+    "category": "Science Fiction",
+    "coverPhoto": "images/the.martian.jpg",
+    "publisher": {
+      "id": 13,
+      "name": "Crown"
+    },
+    "author": {
+      "identityNo": "34",
+      "firstName": "Andy",
+      "lastName": "Weir"
+    }
+  },
+  {
+    "isbn": "978-0593135204",
+    "title": "Project Hail Mary",
+    "year": 2021,
+    "price": 22.99,
+    "page": 496,
+    "category": "Science Fiction",
+    "coverPhoto": "images/project.hail.mary.jpg",
+    "publisher": {
+      "id": 14,
+      "name": "Ballantine Books"
+    },
+    "author": {
+      "identityNo": "34",
+      "firstName": "Andy",
+      "lastName": "Weir"
+    }
+  },
+  {
+    "isbn": "978-0441013593",
+    "title": "Dune Messiah",
+    "year": 2008,
+    "price": 14.99,
+    "page": 336,
+    "category": "Science Fiction",
+    "coverPhoto": "images/dune.messiah.jpg",
+    "publisher": {
+      "id": 2,
+      "name": "Ace"
+    },
+    "author": {
+      "identityNo": "2",
+      "firstName": "Frank",
+      "lastName": "Herbert"
+    }
+  },
+  {
+    "isbn": "978-0345404473",
+    "title": "Do Androids Dream of Electric Sheep?",
+    "year": 1996,
+    "price": 15.5,
+    "page": 244,
+    "category": "Science Fiction",
+    "coverPhoto": "images/do.androids.dream.of.electric.sheep.jpg",
+    "publisher": {
+      "id": 5,
+      "name": "Del Rey"
+    },
+    "author": {
+      "identityNo": "35",
+      "firstName": "Philip",
+      "lastName": "Dick"
+    }
+  },
+  {
+    "isbn": "978-0441478125",
+    "title": "The Left Hand of Darkness",
+    "year": 1987,
+    "price": 16.0,
+    "page": 304,
+    "category": "Science Fiction",
+    "coverPhoto": "images/the.left.hand.of.darkness.jpg",
+    "publisher": {
+      "id": 2,
+      "name": "Ace"
+    },
+    "author": {
+      "identityNo": "36",
+      "firstName": "Ursula",
+      "lastName": "Le Guin"
+    }
+  },
+  {
+    "isbn": "978-0345339706",
+    "title": "The Fellowship of the Ring",
+    "year": 1986,
+    "price": 14.99,
+    "page": 432,
+    "category": "Fantasy",
+    "coverPhoto": "images/the.fellowship.of.the.ring.jpg",
+    "publisher": {
+      "id": 5,
+      "name": "Del Rey"
+    },
+    "author": {
+      "identityNo": "37",
+      "firstName": "J.R.R.",
+      "lastName": "Tolkien"
+    }
+  },
+  {
+    "isbn": "978-0547928227",
+    "title": "The Hobbit",
+    "year": 2012,
+    "price": 15.99,
+    "page": 300,
+    "category": "Fantasy",
+    "coverPhoto": "images/the.hobbit.jpg",
+    "publisher": {
+      "id": 15,
+      "name": "Mariner Books"
+    },
+    "author": {
+      "identityNo": "37",
+      "firstName": "J.R.R.",
+      "lastName": "Tolkien"
+    }
+  },
+  {
+    "isbn": "978-0765326355",
+    "title": "The Way of Kings",
+    "year": 2010,
+    "price": 24.99,
+    "page": 1007,
+    "category": "Fantasy",
+    "coverPhoto": "images/the.way.of.kings.jpg",
+    "publisher": {
+      "id": 12,
+      "name": "Tor Books"
+    },
+    "author": {
+      "identityNo": "38",
+      "firstName": "Brandon",
+      "lastName": "Sanderson"
+    }
+  },
+  {
+    "isbn": "978-0765311788",
+    "title": "Mistborn: The Final Empire",
+    "year": 2006,
+    "price": 18.99,
+    "page": 541,
+    "category": "Fantasy",
+    "coverPhoto": "images/mistborn.the.final.empire.jpg",
+    "publisher": {
+      "id": 12,
+      "name": "Tor Books"
+    },
+    "author": {
+      "identityNo": "38",
+      "firstName": "Brandon",
+      "lastName": "Sanderson"
+    }
+  },
+  {
+    "isbn": "978-0756404741",
+    "title": "The Name of the Wind",
+    "year": 2008,
+    "price": 19.99,
+    "page": 662,
+    "category": "Fantasy",
+    "coverPhoto": "images/the.name.of.the.wind.jpg",
+    "publisher": {
+      "id": 16,
+      "name": "DAW Books"
+    },
+    "author": {
+      "identityNo": "39",
+      "firstName": "Patrick",
+      "lastName": "Rothfuss"
+    }
+  },
+  {
+    "isbn": "978-0553593716",
+    "title": "A Game of Thrones",
+    "year": 2011,
+    "price": 17.99,
+    "page": 835,
+    "category": "Fantasy",
+    "coverPhoto": "images/a.game.of.thrones.jpg",
+    "publisher": {
+      "id": 11,
+      "name": "Bantam"
+    },
+    "author": {
+      "identityNo": "40",
+      "firstName": "George",
+      "lastName": "Martin"
+    }
+  },
+  {
+    "isbn": "978-0316029186",
+    "title": "The Last Wish",
+    "year": 2008,
+    "price": 16.99,
+    "page": 288,
+    "category": "Fantasy",
+    "coverPhoto": "images/the.last.wish.jpg",
+    "publisher": {
+      "id": 17,
+      "name": "Orbit"
+    },
+    "author": {
+      "identityNo": "41",
+      "firstName": "Andrzej",
+      "lastName": "Sapkowski"
+    }
+  },
+  {
+    "isbn": "978-0060850524",
+    "title": "Brave New World",
+    "year": 2006,
+    "price": 15.99,
+    "page": 288,
+    "category": "Classic",
+    "coverPhoto": "images/brave.new.world.jpg",
+    "publisher": {
+      "id": 18,
+      "name": "Harper Perennial"
+    },
+    "author": {
+      "identityNo": "42",
+      "firstName": "Aldous",
+      "lastName": "Huxley"
+    }
+  },
+  {
+    "isbn": "978-0451524935",
+    "title": "1984",
+    "year": 1961,
+    "price": 12.99,
+    "page": 328,
+    "category": "Classic",
+    "coverPhoto": "images/1984.jpg",
+    "publisher": {
+      "id": 19,
+      "name": "Signet Classic"
+    },
+    "author": {
+      "identityNo": "43",
+      "firstName": "George",
+      "lastName": "Orwell"
+    }
+  },
+  {
+    "isbn": "978-1451673319",
+    "title": "Fahrenheit 451",
+    "year": 2012,
+    "price": 14.5,
+    "page": 249,
+    "category": "Classic",
+    "coverPhoto": "images/fahrenheit.451.jpg",
+    "publisher": {
+      "id": 20,
+      "name": "Simon & Schuster"
+    },
+    "author": {
+      "identityNo": "44",
+      "firstName": "Ray",
+      "lastName": "Bradbury"
+    }
+  },
+  {
+    "isbn": "978-0062316097",
+    "title": "Sapiens: A Brief History of Humankind",
+    "year": 2015,
+    "price": 24.99,
+    "page": 464,
+    "category": "History",
+    "coverPhoto": "images/sapiens.a.brief.history.of.humankind.jpg",
+    "publisher": {
+      "id": 18,
+      "name": "Harper"
+    },
+    "author": {
+      "identityNo": "45",
+      "firstName": "Yuval",
+      "lastName": "Harari"
+    }
+  },
+  {
+    "isbn": "978-0374533557",
+    "title": "Thinking, Fast and Slow",
+    "year": 2013,
+    "price": 21.0,
+    "page": 499,
+    "category": "Psychology",
+    "coverPhoto": "images/thinking.fast.and.slow.jpg",
+    "publisher": {
+      "id": 21,
+      "name": "Farrar, Straus and Giroux"
+    },
+    "author": {
+      "identityNo": "46",
+      "firstName": "Daniel",
+      "lastName": "Kahneman"
+    }
+  },
+  {
+    "isbn": "978-0735211292",
+    "title": "Atomic Habits",
+    "year": 2018,
+    "price": 27.0,
+    "page": 320,
+    "category": "Self-Help",
+    "coverPhoto": "images/atomic.habits.jpg",
+    "publisher": {
+      "id": 22,
+      "name": "Avery"
+    },
+    "author": {
+      "identityNo": "47",
+      "firstName": "James",
+      "lastName": "Clear"
+    }
+  },
+  {
+    "isbn": "978-0307887894",
+    "title": "The Lean Startup",
+    "year": 2011,
+    "price": 26.0,
+    "page": 336,
+    "category": "Business",
+    "coverPhoto": "images/the.lean.startup.jpg",
+    "publisher": {
+      "id": 13,
+      "name": "Crown Business"
+    },
+    "author": {
+      "identityNo": "48",
+      "firstName": "Eric",
+      "lastName": "Ries"
+    }
+  },
+  {
+    "isbn": "978-0804139298",
+    "title": "Zero to One",
+    "year": 2014,
+    "price": 25.0,
+    "page": 224,
+    "category": "Business",
+    "coverPhoto": "images/zero.to.one.jpg",
+    "publisher": {
+      "id": 13,
+      "name": "Crown Business"
+    },
+    "author": {
+      "identityNo": "49",
+      "firstName": "Peter",
+      "lastName": "Thiel"
+    }
+  },
+  {
+    "isbn": "978-0393354324",
+    "title": "The Blind Watchmaker",
+    "year": 2015,
+    "price": 18.95,
+    "page": 496,
+    "category": "Science",
+    "coverPhoto": "images/the.blind.watchmaker.jpg",
+    "publisher": {
+      "id": 23,
+      "name": "W. W. Norton"
+    },
+    "author": {
+      "identityNo": "50",
+      "firstName": "Richard",
+      "lastName": "Dawkins"
+    }
+  },
+  {
+    "isbn": "978-0345539434",
+    "title": "Cosmos",
+    "year": 2013,
+    "price": 19.0,
+    "page": 432,
+    "category": "Science",
+    "coverPhoto": "images/cosmos.jpg",
+    "publisher": {
+      "id": 14,
+      "name": "Ballantine Books"
+    },
+    "author": {
+      "identityNo": "51",
+      "firstName": "Carl",
+      "lastName": "Sagan"
+    }
+  },
+  {
+    "isbn": "978-0553380163",
+    "title": "A Brief History of Time",
+    "year": 1998,
+    "price": 18.0,
+    "page": 212,
+    "category": "Science",
+    "coverPhoto": "images/a.brief.history.of.time.jpg",
+    "publisher": {
+      "id": 11,
+      "name": "Bantam"
+    },
+    "author": {
+      "identityNo": "52",
+      "firstName": "Stephen",
+      "lastName": "Hawking"
+    }
+  },
+  {
+    "isbn": "978-0385537858",
+    "title": "Inferno",
+    "year": 2013,
+    "price": 16.99,
+    "page": 480,
+    "category": "Thriller",
+    "coverPhoto": "images/inferno.jpg",
+    "publisher": {
+      "id": 24,
+      "name": "Doubleday"
+    },
+    "author": {
+      "identityNo": "53",
+      "firstName": "Dan",
+      "lastName": "Brown"
+    }
+  }
+]

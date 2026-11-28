@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local database backups
+BOOKSTORE-backup.archive
+
+# Operating system files
+.DS_Store
+Thumbs.db

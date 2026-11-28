@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bookstore-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: bookstore-api
+  template:
+    metadata:
+      labels:
+        app: bookstore-api
+    spec:
+      containers:
+      - name: bookstore-api
+        image: bookstore-api:v2
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 5000
+        env:
+        - name: MONGO_URI
+          value: "mongodb://admin:admin@mongodb:27017/?authSource=admin"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: bookstore-api
+spec:
+  selector:
+    app: bookstore-api
+  ports:
+  - port: 5000
+    targetPort: 5000
+  type: ClusterIP

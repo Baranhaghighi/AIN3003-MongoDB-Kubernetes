@@ -127,7 +127,33 @@ Wait for the StatefulSet to become ready:
 kubectl rollout status statefulset/mongodb-stateful
 ```
 
-### 7.2 Deploy the Flask Application
+### 7.2 Import the BOOKSTORE Dataset
+
+After MongoDB is ready, import the dataset from the `database/books_combined.json` file.
+
+Copy the JSON file into the MongoDB pod:
+
+```bash
+kubectl cp database/books_combined.json mongodb-stateful-0:/tmp/books_combined.json
+```
+
+Import the records into the `BOOKSTORE.books` collection:
+
+```bash
+kubectl exec mongodb-stateful-0 -- mongoimport -u admin -p admin --authenticationDatabase admin --db BOOKSTORE --collection books --file /tmp/books_combined.json --jsonArray --drop
+```
+
+The `--jsonArray` option tells `mongoimport` that the file contains a JSON array. The `--drop` option replaces the existing `books` collection before importing, so this command is intended for the initial dataset setup or when you deliberately want to replace that collection. Do not rerun it if you want to keep records added or changed later through the API.
+
+Verify the number of imported books:
+
+```bash
+kubectl exec mongodb-stateful-0 -- mongosh -u admin -p admin --authenticationDatabase admin --quiet --eval 'db.getSiblingDB("BOOKSTORE").books.countDocuments()'
+```
+
+For the included dataset, the expected result is `59`.
+
+### 7.3 Deploy the Flask Application
 
 First, build and load the Docker image:
 
@@ -148,7 +174,7 @@ Check the deployment:
 kubectl rollout status deployment/bookstore-api
 ```
 
-### 7.3 Access the Application
+### 7.4 Access the Application
 
 To access the API from the local environment, use port forwarding:
 

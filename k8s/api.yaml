@@ -13,14 +13,17 @@ spec:
         app: bookstore-api
     spec:
       containers:
-      - name: bookstore-api
-        image: bookstore-api:v2
-        imagePullPolicy: IfNotPresent
-        ports:
-        - containerPort: 5000
-        env:
-        - name: MONGO_URI
-          value: "mongodb://admin:admin@mongodb:27017/?authSource=admin"
+        - name: bookstore-api
+          image: bookstore-api:v2
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000
+          env:
+            - name: MONGO_URI
+              valueFrom:
+                secretKeyRef:
+                  name: mongodb-secret
+                  key: MONGO_URI
 ---
 apiVersion: v1
 kind: Service
@@ -30,6 +33,6 @@ spec:
   selector:
     app: bookstore-api
   ports:
-  - port: 5000
-    targetPort: 5000
+    - port: 5000
+      targetPort: 5000
   type: ClusterIP

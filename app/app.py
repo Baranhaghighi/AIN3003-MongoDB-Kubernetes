@@ -6,10 +6,9 @@ from pymongo.errors import PyMongoError
 
 app = Flask(__name__)
 
-MONGO_URI = os.getenv(
-    "MONGO_URI",
-    "mongodb://admin:admin@mongodb:27017/?authSource=admin"
-)
+# The connection string must be provided through the environment.
+# In Kubernetes, it is read from the mongodb-secret Secret.
+MONGO_URI = os.environ["MONGO_URI"]
 
 client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)
 db = client["BOOKSTORE"]
@@ -50,7 +49,8 @@ def get_books():
         result = [serialize_book(book) for book in books.find()]
         return jsonify(result), 200
     except PyMongoError as error:
-        return jsonify({"error": str(error)}), 500
+        app.logger.exception("Failed to retrieve books")
+        return jsonify({"error": "Database operation failed"}), 500
 
 
 @app.route("/books/<book_id>", methods=["GET"])
@@ -65,8 +65,9 @@ def get_book(book_id):
             return jsonify({"error": "Book not found"}), 404
 
         return jsonify(serialize_book(book)), 200
-    except PyMongoError as error:
-        return jsonify({"error": str(error)}), 500
+    except PyMongoError:
+        app.logger.exception("Failed to retrieve book")
+        return jsonify({"error": "Database operation failed"}), 500
 
 
 @app.route("/books", methods=["POST"])
@@ -82,8 +83,9 @@ def create_book():
             "message": "Book created successfully",
             "id": str(result.inserted_id)
         }), 201
-    except PyMongoError as error:
-        return jsonify({"error": str(error)}), 500
+    except PyMongoError:
+        app.logger.exception("Failed to create book")
+        return jsonify({"error": "Database operation failed"}), 500
 
 
 @app.route("/books/<book_id>", methods=["PUT"])
@@ -97,6 +99,8 @@ def update_book(book_id):
         return jsonify({"error": "A JSON update object is required"}), 400
 
     data.pop("_id", None)
+    if not data:
+        return jsonify({"error": "At least one updatable field is required"}), 400
 
     try:
         result = books.update_one(
@@ -108,8 +112,9 @@ def update_book(book_id):
             return jsonify({"error": "Book not found"}), 404
 
         return jsonify({"message": "Book updated successfully"}), 200
-    except PyMongoError as error:
-        return jsonify({"error": str(error)}), 500
+    except PyMongoError:
+        app.logger.exception("Failed to update book")
+        return jsonify({"error": "Database operation failed"}), 500
 
 
 @app.route("/books/<book_id>", methods=["DELETE"])
@@ -124,8 +129,9 @@ def delete_book(book_id):
             return jsonify({"error": "Book not found"}), 404
 
         return jsonify({"message": "Book deleted successfully"}), 200
-    except PyMongoError as error:
-        return jsonify({"error": str(error)}), 500
+    except PyMongoError:
+        app.logger.exception("Failed to delete book")
+        return jsonify({"error": "Database operation failed"}), 500
 
 
 if __name__ == "__main__":
